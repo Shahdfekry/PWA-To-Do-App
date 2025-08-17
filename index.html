@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="main.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+  <body>
+    <header>
+      <h1 class="header">To do list</h1>
+      <div>
+        <button class="btn" id="notification-btn">Enable Notification</button>
+        <button class="btn" id="install-btn">Install</button>
+      </div>
+    </header>
+    <main>
+      <section class="form-section">
+        <h2 class="header">Add new to do</h2>
+        <form>
+          <div class="task-title">
+            <input type="text" id="title" placeholder="Task Title" />
+          </div>
+          <div class="task-time">
+            <input type="number" id="hours" placeholder="Hours (hh)" />
+            <input type="number" id="mins" placeholder="Mins (mm)" />
+          </div>
+          <div class="task-date">
+            <select id="day">
+              <option value="">Day</option>
+            </select>
+            <select id="month">
+              <option value="">Month</option>
+            </select>
+            <select id="year">
+              <option value="">Year</option>
+            </select>
+          </div>
+          <input type="button" value="Add Task" class="btn" id="addTask" />
+        </form>
+      </section>
+      <section class="added-tasks">
+        <h2 id="tasks-count" class="header"></h2>
+        <div id="tasks"></div>
+      </section>
+    </main>
+    <script src="idb.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
